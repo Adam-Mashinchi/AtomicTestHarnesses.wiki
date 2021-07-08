@@ -1,0 +1,3 @@
+- [Home](https://github.com/redcanaryco/AtomicTestHarnesses/wiki/)
+- [Getting started](https://github.com/redcanaryco/AtomicTestHarnesses/wiki/Getting-started)
+- [Validating tests with Pester](https://github.com/redcanaryco/AtomicTestHarnesses/wiki/Validating-tests-with-Pester)
